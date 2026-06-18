@@ -11,3 +11,8 @@ obj/
 #Archivos .tmp en cualquier subdirectorio
 **/*.tmp
 **/*.env
+
+motas_personales.txt
+secrets.txt
+secrets2.txt
+secrets3.txt
